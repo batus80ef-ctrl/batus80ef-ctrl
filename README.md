@@ -28,12 +28,13 @@ Java, Python, C++20 ve modern web/mobil teknolojileriyle gerçek problemlere yö
 
 | Proje | Açıklama | Teknolojiler | Bağlantı |
 | :--- | :--- | :--- | :--- |
+| **batu-portfolio** | Bento Grid mimarili, filtrelenebilir proje vitrini ve erişilebilir modal destekli kişisel portfolyo sitesi. | `React 19` `Vite` `Tailwind v4` `Framer Motion` | [Repo](https://github.com/batus80ef-ctrl/batu-portfolio) · [Canlı](https://batu-portfolio-jet.vercel.app) |
 | **Atmos-weather** | Çoklu NWP modelleri (`ECMWF`, `GFS`, `ICON`), canlı radar, Skew-T ve Gemini AI entegrasyonlu meteoroloji istasyonu. | `JavaScript` `Capacitor` `Android` `WebGL` `Gemini API` | [Repo](https://github.com/batus80ef-ctrl/Atmos-weather) |
 | **Monetra** | Harici bağımlılık olmadan saf Java Swing + `Graphics2D` ile yazılmış finans, bütçe ve fatura istihbarat uygulaması. | `Java` `Swing` `Graphics2D` `CSV` | [Repo](https://github.com/batus80ef-ctrl/Monetra) |
-| **SonarGuard** | `AudioWorklet` tabanlı cihaz içi ultrasonik FMCW/Doppler uzamsal radar, I/Q solunum ve PCG tarama uygulaması. | `React` `AudioWorklet` `Capacitor` `Android` | [Repo](https://github.com/batus80ef-ctrl/sonarguard) |
-| **Batu AI** | Google GenAI SDK ve yerel Ollama (`gemma3:4b`) hibrit mimarili, RAG, bellek grafiği ve tool-calling destekli asistan. | `Python` `FastAPI` `Gemini API` `Ollama` `RAG` | [Vitrin](https://batu-portfolio-jet.vercel.app) |
-| **SilentTrace** | `TDOA` (Gauss-Newton), `Kalman`, 2 modelli `IMM` ve `GDOP` tabanlı pasif hedef takip ve atış kontrol simülasyon motoru. | `C++20` `CMake` `TDOA` `IMM` | [Vitrin](https://batu-portfolio-jet.vercel.app) |
-| **Nexus** | 136 şehir, çatı GES/BESS, IPCC iklim senaryoları ve Scope 3 karbon/su ayak izi simülasyon platformu. | `JavaScript` `HTML/CSS` `Simülasyon` | [Vitrin](https://batu-portfolio-jet.vercel.app) |
+| **SonarGuard** | `AudioWorklet` tabanlı cihaz içi ultrasonik FMCW/Doppler uzamsal radar, I/Q solunum ve PCG tarama uygulaması. | `React` `AudioWorklet` `Capacitor` `Android` `DSP` | [Repo](https://github.com/batus80ef-ctrl/sonarguard) |
+| **Batu AI** | Google GenAI SDK ve yerel Ollama (`gemma3:4b`) hibrit mimarili, RAG, bellek grafiği ve tool-calling destekli asistan. | `Python` `FastAPI` `Gemini API` `Ollama` `RAG` | [Repo](https://github.com/batus80ef-ctrl/batu-ai) |
+| **SilentTrace** | `TDOA` (Gauss-Newton), `Kalman`, 2 modelli `IMM` ve `GDOP` tabanlı pasif hedef takip ve atış kontrol simülasyon motoru. | `C++20` `CMake` `TDOA` `IMM` `Kalman` | [Repo](https://github.com/batus80ef-ctrl/SilentTrace) |
+| **Nexus** | 136 şehir, çatı GES/BESS, IPCC iklim senaryoları ve Scope 3 karbon/su ayak izi simülasyon platformu. | `JavaScript` `HTML5` `CSS3` `Simülasyon` | [Repo](https://github.com/batus80ef-ctrl/nexus) |
 
 ---
 
